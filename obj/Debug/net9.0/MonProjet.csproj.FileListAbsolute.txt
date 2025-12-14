@@ -1,0 +1,28 @@
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\bin\Debug\net9.0\MonProjet.exe
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\bin\Debug\net9.0\MonProjet.deps.json
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\bin\Debug\net9.0\MonProjet.runtimeconfig.json
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\bin\Debug\net9.0\MonProjet.dll
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\bin\Debug\net9.0\MonProjet.pdb
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.AssemblyInfoInputs.cache
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.AssemblyInfo.cs
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.csproj.CoreCompileInputs.cache
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.dll
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\refint\MonProjet.dll
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.pdb
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.genruntimeconfig.cache
+C:\Users\Théo Gester\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\ref\MonProjet.dll
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\bin\Debug\net9.0\MonProjet.exe
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\bin\Debug\net9.0\MonProjet.deps.json
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\bin\Debug\net9.0\MonProjet.runtimeconfig.json
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\bin\Debug\net9.0\MonProjet.dll
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\bin\Debug\net9.0\MonProjet.pdb
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.AssemblyInfoInputs.cache
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.AssemblyInfo.cs
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.csproj.CoreCompileInputs.cache
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.dll
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\refint\MonProjet.dll
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.pdb
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\MonProjet.genruntimeconfig.cache
+C:\Users\theog\OneDrive\Documents\IngénieurIndustriel\2025-2026\POO\Labo2\MonProjet\obj\Debug\net9.0\ref\MonProjet.dll
